@@ -1,4 +1,23 @@
-﻿# Web3 Ecosystem Research, Smart Contract Audits & Testnet Tooling
+## Featured Ecosystem Tooling & Grant Milestones
+
+### 1. Datagram Network — Cross-Platform Node Readiness CLI (`v0.2.0-alpha`)
+- **Repository:** [https://github.com/Obi1Web3/DATAGRAM-NETWORK-CLI](https://github.com/Obi1Web3/DATAGRAM-NETWORK-CLI)
+- **Latest Release:** [v0.2.0-alpha — Cross-Platform Linux & Windows Node Diagnostics](https://github.com/Obi1Web3/DATAGRAM-NETWORK-CLI/releases/tag/v0.2.0-alpha)
+- **Upstream Open-Source Contribution:** [Pull Request #1 -> HunTEH4/DATAGRAM-NETWORK-CLI](https://github.com/HunTEH4/DATAGRAM-NETWORK-CLI/pull/1)
+- **Stack:** Bash (Ubuntu/Linux VPS), PowerShell (Windows), DePIN Infrastructure
+- **Key Deliverables:**
+  - Built automated pre-flight node validation scripts (`scripts/check-datagram-node.sh` and `scripts/check-datagram-node.ps1`) verifying vCPU, RAM, disk allocation, CLI dependencies, binary paths, and Alpha Testnet endpoint connectivity.
+  - Authored structured operator onboarding and telemetry verification documentation (`docs/`, `CHANGELOG.md`) and submitted upstream PR #1.
+
+### 2. Brevis Arca — AI Coding Session Workflow
+- **Repository:** [https://github.com/Obi1Web3/brevis-arca-ai-workflow](https://github.com/Obi1Web3/brevis-arca-ai-workflow)
+- **Stack:** OpenAI Codex CLI, VS Code, Node.js, Brevis Arca Desktop App
+- **Key Deliverables:**
+  - Configured local CLI agent environment, GitHub OAuth identity linking, and USDC payout pipeline for verifiable AI coding session submissions.
+
+---
+
+# Web3 Ecosystem Research, Smart Contract Audits & Testnet Tooling
 
 ## Core Grant Proof Links
 1. **BibliothecaDAO Forked Repository:** [://github.com/lordship-stREALMS](https://://github.com/lordship-stREALMS)
@@ -20,3 +39,4 @@
 - **[`DATAGRAM-NETWORK-CLI`](https://://github.com/DATAGRAM-NETWORK-CLI):** CLI setup guide, automated readiness diagnostics, and network tooling.
 - **[`humanity-sybil-starter`](https://://github.com/humanity-sybil-starter):** Proof-of-personhood and Sybil-resistance integration starter tooling.
 - **[`brevis-arca-ai-workflow`](https://://github.com/brevis-arca-ai-workflow):** ZK-coprocessor data verification and automated Web3 research workflows.
+
