@@ -1,11 +1,22 @@
 ﻿# Web3 Ecosystem Research, Smart Contract Audits & Testnet Tooling
 
-## Active Contributions & Testnet Logs
-1. **Datagram Network (`DATAGRAM-NETWORK-CLI`)**: Open-source node setup documentation and automated PowerShell hardware/readiness diagnostic tooling for DePIN operators.
-   - **Standalone Repo:** [Obi1Web3/DATAGRAM-NETWORK-CLI](https://github.com/Obi1Web3/DATAGRAM-NETWORK-CLI)
-   - **Diagnostic Snapshot:** [`/datagram-depin-node/datagram-node-diagnostic.md`](./datagram-depin-node/datagram-node-diagnostic.md)
-2. **BibliothecaDAO (`lordship-stREALMS`)**: Forked and analyzed `stRealms` and `veLords` staking/bridging Solidity architectures.
-   - **Forked Repo:** [Obi1Web3/lordship-stREALMS](https://github.com)
-   - **Inspection Log:** [`/bibliothecadao-strealms/lordship-strealms-inspection.md`](./bibliothecadao-strealms/lordship-strealms-inspection.md)
-3. **GIWA Sepolia / GAMA Protocol**: End-to-end testnet validation of bonding-curve token launches ("The First Firing") and RPC latency benchmarks. See `/giwa-gama-testnet`.
-4. **Daejin Prediction Markets**: Binary market specification design, resolution criteria frameworks, and liquidity tracking. See `/daejin-market-analytics`.
+## Core Grant Proof Links
+1. **BibliothecaDAO Forked Repository:** [://github.com](https://://github.com)
+2. **Structured Technical Portfolio:** [://github.com](https://github.com)
+3. **GIWA Sepolia Explorer TX Proof:** See [/giwa-gama-testnet/README.md](./giwa-gama-testnet/README.md)
+
+---
+
+## Portfolio Modules
+- **[/bibliothecadao-strealms](./bibliothecadao-strealms):** Solidity architecture inspection and contract sizing analysis for stRealms and eLords.
+- **[/giwa-gama-testnet](./giwa-gama-testnet):** End-to-end testnet validation of GAMA bonding-curve launches ("The First Firing") and RPC latency benchmarks.
+- **[/daejin-market-analytics](./daejin-market-analytics):** Binary market specification design and resolution criteria frameworks.
+- **[/execution-proofs](./execution-proofs):** Timestamped terminal execution transcripts verifying reproducible local tooling.
+
+---
+
+## Additional Public Web3 Repositories (Obi1Web3)
+- **[pplied-security-and-dev-labs](https://github.com):** Smart contract security research, vulnerability reproductions, and auditing labs.
+- **[DATAGRAM-NETWORK-CLI](https://github.com):** CLI setup guide, automated readiness diagnostics, and network tooling.
+- **[humanity-sybil-starter](https://github.com):** Proof-of-personhood and Sybil-resistance integration starter tooling.
+- **[revis-arca-ai-workflow](https://github.com):** ZK-coprocessor data verification and automated Web3 research workflows.
