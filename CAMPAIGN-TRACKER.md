@@ -10,3 +10,9 @@
 | **Rayls Enygma Testnet** | Validator / Testnet | **Pre-Mainnet** | Opportunity | **High** - Privacy L2 & validator RPC benchmarking |
 | **GAMA (GIWA Sepolia)** | Season 1 Testnet | **Dec 23** | **Tracked** | **Active** - Chain ID 91342 RPC & Privy wallet log |
 | **Syndicate Filtered Pipeline (Action 99+)** | 352 SynPoints (#1533) | **Ongoing** | **Active** | **High** - Filtered Testnet, Node & RWA Quests via sndct.app |
+
+## Archived & Historical Security Case Studies
+
+| Event / Case Study | Timeline (2026) | Status | Repo Documentation |
+| :--- | :--- | :--- | :--- |
+| **$H / $HUMANITY Contract Compromise & Kraken Delisting** | Jun  Oct 2, 2026 | Archived (Past Cutoff) | [\/security-incident-research/humanity-token-migration-postmortem.md\](./security-incident-research/humanity-token-migration-postmortem.md) |
