@@ -16,3 +16,4 @@
 | Event / Case Study | Timeline (2026) | Status | Repo Documentation |
 | :--- | :--- | :--- | :--- |
 | **$H / $HUMANITY Contract Compromise & Kraken Delisting** | Jun  Oct 2, 2026 | Archived (Past Cutoff) | [\/security-incident-research/humanity-token-migration-postmortem.md\](./security-incident-research/humanity-token-migration-postmortem.md) |
+
